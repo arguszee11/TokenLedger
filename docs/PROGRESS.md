@@ -1,8 +1,8 @@
 # TokenLedger — Progress
 
-**Current lesson:** 0 — Setup (WSL2, uv)
-**Status:** Docs ready — start Lesson 0
-**Last updated:** 2026-12-09
+**Current lesson:** 0 — Setup (Windows, uv)
+**Status:** WSL2 failed → native Windows. Next: install uv
+**Last updated:** 2026-12-10
 
 ## Overall checklist (project "Done when")
 - [ ] All tests pass
@@ -14,7 +14,7 @@
 ## Lesson status
 | # | Lesson | What I learn | Status |
 |---|--------|--------------|--------|
-| 0 | Setup | WSL2, uv, Python 3.13 | ⏳ next |
+| 0 | Setup | PowerShell, uv, Python 3.13 | ⏳ in progress |
 | 1 | The log record | Python vs JS/TS, functions, type hints, dataclass | ⬜ |
 | 2 | Validating input | Pydantic v2 | ⬜ |
 | 3 | Money & prices | Decimal, settings file | ⬜ |
@@ -31,7 +31,9 @@ Legend: ⬜ not started · ⏳ next / in progress · ✅ done
 ## Test log
 | Date | Lesson | Command | Result |
 |------|--------|---------|--------|
-| — | — | — | — |
+| 2026-12-10 | 0 | `wsl --status` | WSL not installed |
+| 2026-12-10 | 0 | `wsl --install -d Ubuntu` | ❌ Error 14098: component store corrupted (VirtualMachinePlatform) |
 
 ## Lesson log
 - **2026-12-09** — Defined the project. Wrote PRD (what/why/how, where the diary comes from, glossary), CLAUDE.md (goals & teaching rules), detailed PLAN, PROGRESS. Added p50/p95 explanation. Docs ready.
+- **2026-12-10** — Learned what an OS, Linux, Ubuntu and WSL2 are and why devs use them. WSL2 install failed (Windows component store corrupted) → asked IT to repair. Decided: continue on native Windows + PowerShell + uv; move to WSL2 later if fixed.

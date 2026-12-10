@@ -27,11 +27,12 @@ TokenLedger/
 ## Lesson 0 — Setup your laptop
 **Why:** before writing code, you need the tools installed — like setting up a kitchen before cooking.
 **You will:**
-1. Check if WSL2 is allowed on your company laptop (`wsl --status` in PowerShell). If blocked → native Windows plan.
-2. Install Ubuntu (WSL2), then **uv** (installs Python for you).
-3. Create the project with `uv init` → get `pyproject.toml`.
+1. ~~Install WSL2~~ — tried; failed with a Windows error (14098). Using native Windows instead.
+2. Install **uv** in PowerShell, in your user folder (no admin). uv also installs Python for you.
+3. Install Python 3.13 with uv.
+4. Create the project with `uv init` → get `pyproject.toml`.
 
-**Learn:** what a terminal, WSL, uv and `pyproject.toml` are.
+**Learn:** what a terminal (PowerShell), WSL, uv and `pyproject.toml` are.
 **Done when:** `uv run python --version` prints 3.13.
 
 ## Lesson 1 — Python vs JS/TS: describe one diary line

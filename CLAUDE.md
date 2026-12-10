@@ -9,7 +9,7 @@
 ## 1. Who I am (the learner)
 - Founder learning to become a **senior engineer**.
 - Use JavaScript/TypeScript and React daily. **Complete beginner in Python**, packages, CLI tools.
-- Windows **company laptop**: cannot install Docker or admin-level tools. Use **WSL2 (Ubuntu)** for everything; if WSL2 is blocked by the company, fall back to native Windows + uv (no admin needed). Give WSL/PowerShell commands, never macOS-only ones.
+- Windows **company laptop**: cannot install Docker or admin-level tools. Use **native Windows + PowerShell + uv** (no admin needed). Give PowerShell commands, never macOS/Linux-only ones. Use `pathlib` for file paths so code runs on any OS. WSL2 install failed (Windows component store corrupted, error 14098) — IT asked to repair; move to WSL2 later if fixed.
 
 ## 2. My goals
 1. **Short-term:** finish TokenLedger and understand every line of it.
@@ -30,7 +30,7 @@
 | Code quality | ruff (style), mypy --strict (types), pre-commit (auto-checks) |
 
 ## 4. Stack
-Python 3.13 · uv · Typer · Pydantic v2 · Rich · pytest · ruff · mypy · pre-commit · WSL2 (Ubuntu).
+Python 3.13 · uv · Typer · Pydantic v2 · Rich · pytest · ruff · mypy · pre-commit · Windows (PowerShell).
 
 ## 5. How to teach me (every lesson)
 1. Small lessons: 1–2 new ideas, at most one new file.
